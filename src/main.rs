@@ -21,7 +21,7 @@ fn main() {
         }
     };
 
-    let count = contents.lines().count();
+    let count = contents.lines().count(); 
 
     match command.as_str() {
         "list" => {
